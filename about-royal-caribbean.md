@@ -7,4 +7,4 @@ Explore our history and see for yourself how we have created a fleet where innov
 ![royal caribbean ships](http://royalcaribbean.golden-tours.co.il/upload/original/1437556666.jpg)
 
 
-[http://royalcaribbean.golden-tours.co.il](royal caribbean website)
+[http://royalcaribbean.golden-tours.co.il/](link to royal caribbean website)
